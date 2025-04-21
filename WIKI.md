@@ -1,0 +1,2 @@
+# Eerik
+## keeruline otseseslt ei olnud koodi poolest midagi sest leidsin video mille kirjutasin maha suht üks ühele. Raskem osa oli telefonist testimine kuna android studio konfigureerimine võttis aega ja said ühe SDK tool-i korda ja siis tuli et midagi on veel puudu. Selle seadistamisega läks 2x kauem kui koodi endaga.
